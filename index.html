@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <article data-testid="test-profile-card" id="container">
+      <figure>
+        <img
+          data-testid="test-user-avatar"
+          src="/passport.jpeg"
+          alt="Profile photo of Stephan"
+        />
+      </figure>
+
+      <div class="details">
+        <h2 data-testid="test-user-name" id="user-name">Stephan Thomas</h2>
+        <p data-testid="test-user-bio" id="user-bio">
+          Fullstack Dev who breaks things for fun.
+        </p>
+        <p data-testid="test-user-time"></p>
+
+        <nav data-testid="test-user-social-links" id="social-links">
+          <a
+            href="https://x.com/XavierTomas001"
+            data-testid="test-user-social-twitter"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Twitter</a
+          >
+          <a
+            href="https://github.com/Stephan-Thomas"
+            data-testid="test-user-social-github"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.facebook.com/profile.php?id=100091955856270"
+            data-testid="test-user-social-facebook"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook</a
+          >
+        </nav>
+
+        <section data-testid="test-user-hobbies" id="user-hobbies">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Sleeping</li>
+            <li>Playing Games</li>
+            <li>Coding</li>
+            <li>Watching Anime</li>
+          </ul>
+        </section>
+
+        <section data-testid="test-user-dislikes" id="user-dislikes">
+          <h3>Dislikes</h3>
+          <ul>
+            <li>Stress</li>
+            <li>Parties</li>
+            <li>Smoking</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </body>
+</html>
